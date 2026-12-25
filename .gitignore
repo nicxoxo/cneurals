@@ -1,0 +1,19 @@
+# Binaris
+*.exe
+*.o
+/cneurals
+
+# Dades i prediccions: es regeneren
+*.parquet
+*.bin
+/data/
+/out/
+
+# Python
+.venv/
+__pycache__/
+
+# Local
+CLAUDE.local.md
+.env
+.vscode/
